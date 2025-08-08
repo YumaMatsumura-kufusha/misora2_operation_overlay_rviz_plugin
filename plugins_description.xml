@@ -1,0 +1,11 @@
+<library path="misora2_operation_overlay_rviz_plugin">
+  <class
+    name="misora2_operation_overlay_rviz_plugin/OperationOverlay"
+    type="misora2_operation_overlay_rviz_plugin::OperationOverlay"
+    base_class_type="rviz_common::Display"
+  >
+    <description>
+      operation overlay
+    </description>
+  </class>
+</library>
